@@ -1,0 +1,6 @@
+{
+  "name": "Network Test Tool",
+  "description": "Mô phỏng mạng kém (trễ 200-500ms, mất gói 30-50%) cho ứng dụng được chọn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
